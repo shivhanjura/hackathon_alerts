@@ -18,14 +18,14 @@
   "devfolio:4470b13a397a413ca598d4413820eee5": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Texus 2027"
   },
   "devfolio:60f12127ec07449caefff79fb2eb2aa6": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Thunder Code Season 01"
   },
@@ -39,161 +39,175 @@
   "devfolio:6a9a810d11934e278fe5a13409791cde": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Touch Some Grass"
+  },
+  "devfolio:6f9981ab82194d838b37f50ed8ff07d1": {
+   "closing": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "opened": false,
+   "title": "Susegad Sprint 2027"
   },
   "devfolio:819bd7bcedf34639aa2f1ac9444265f8": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Hackfinity27"
   },
   "devfolio:b6c18abf752947ea96e07c766da8b32e": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "HackNorth: Polar Edition"
   },
   "devfolio:c84b90d65eff4ae083366fc1cc549e81": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "hackodisha-6.0"
   },
   "devfolio:cd4f5f7185d34287a43a12910978e19d": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "HACK2027"
   },
   "devfolio:f70d5bcd5515445b82f0f5342157b20a": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "CTF CICADA 2026"
   },
   "devpost:27097": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "evensonarisnord"
   },
   "devpost:29914": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "Women in Data 2026"
   },
   "devpost:30359": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "CrackleHacks"
   },
   "devpost:30455": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "Cosmo Hacks 2026"
   },
   "devpost:30740": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Code for Humanity"
   },
   "devpost:30764": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Syntax Summit"
   },
   "devpost:30789": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Arbiter Hacks V1"
   },
   "devpost:31083": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "QNX Global Hackathon"
   },
   "devpost:31108": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "InnovArt 2027: Art and Technology Hack Day"
   },
   "devpost:31134": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "MACHINE AGE"
   },
   "devpost:31222": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "checkpoint 1 \u2014 games for good"
   },
   "devpost:31297": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "BUILD 4 ALL"
   },
   "devpost:31480": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "AI Agents for Founders Challenge \u2014 HETIC 2026"
+  },
+  "devpost:31552": {
+   "closing": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "opened": true,
+   "title": "UGREEN Hackathon 2026 on AI NAS"
   },
   "devpost:31571": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026"
   },
   "devpost:31572": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Codegeist 2026: Build with context. Ship with confidence."
   },
   "devpost:31641": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "AGENTRA 2K26"
   },
   "devpost:31642": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "AWS MSP AI Hackathon"
   },
@@ -207,280 +221,280 @@
   "devpost:31734": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "305 CodeFest Edition December 2026 \u2014 305Hackathons.vercel.app"
   },
   "devpost:31767": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Westlake_Chaparrals_Hack"
   },
   "devpost:31787": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "GenHacks"
   },
   "devpost:31795": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "AccessED Hacks"
   },
   "devpost:31796": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "SafeSpace Hacks - Judges Needed"
   },
   "devpost:31797": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Green Shift Hacks"
   },
   "devpost:31798": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Taskforge"
   },
   "devpost:31873": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "HackOut! 2027"
   },
   "devpost:31882": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "CSAIC Hack-AI-Thon"
   },
   "devpost:31886": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Build with AI - PICO Space Program"
   },
   "devpost:31893": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Twilio Voice AI Hackathon"
   },
   "devpost:31905": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Teens in AI Global Challenge 2027"
   },
   "devpost:31907": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Build Your First AI App"
   },
   "devpost:31924": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "HACKRISE'26"
   },
   "devpost:31960": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)"
   },
   "devpost:31972": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "SLAY HACKS"
   },
   "devpost:31974": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "PhysTech 2027: Physical Activity and Technology Hack Day"
   },
   "devpost:31994": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "AI OpenBuild"
   },
   "devpost:32017": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Inceptrix 3.0"
   },
   "devpost:32024": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Relate by Neo4j Hackathon"
   },
   "devpost:32026": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Open Agentic Web Challenge"
   },
   "devpost:32031": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "Steel City Codes Healthcare Hackathon"
   },
   "devpost:32057": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "Ryze Hacks 2026"
   },
   "devpost:32060": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Silicon Valley Buildathon"
   },
   "devpost:32061": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Peninsula Innovation Hackathon"
   },
   "devpost:32062": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology"
   },
   "devpost:32066": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "Arioron Think 2026"
   },
   "devpost:32072": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "InnovateHER Hackathon: Girls Who Code"
   },
   "devpost:32093": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "FRONTIER//26"
   },
   "devpost:32103": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "Syntax Hacks 2026"
   },
   "devpost:32132": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "OVO Hack 48"
   },
   "devpost:32133": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Creators AI Winter Challenge"
   },
   "devpost:32134": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Dev Winter of Creativity"
   },
   "devpost:32141": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "unihacks"
   },
   "devpost:32161": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Hackstead: Winterfest"
   },
   "devpost:32209": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "JanHacks\u2122 2027"
   },
   "devpost:32218": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Global Perceive Drawing Challenge"
   },
   "devpost:32225": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "PromptWarsXSyntaxSquad"
   },
   "devpost:32230": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "HackTheFashion Global'26"
   },
   "devpost:32231": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Zyrelyx Global AI Hackathon"
   },
@@ -494,149 +508,156 @@
   "devpost:32251": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "TechArenaX Vibe Coding Challenge \u2014 Season 01"
   },
   "devpost:32261": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "STEM For Tomorrow"
   },
   "devpost:32265": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Innovate for Impact"
   },
   "devpost:32267": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Global Open source competition (Elite Coders Winter of Code)"
   },
   "devpost:32272": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "AI Sprouts Winter Hackathon"
   },
   "devpost:32277": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "MOROCCO DEV CHALLENGE 2027"
   },
   "devpost:32282": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "UrbanForge: Engineering Tomorrow's Cities"
   },
   "devpost:32284": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "Global FinTech Innovation Challenge 2026"
   },
   "devpost:32285": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "AI for Humanity"
   },
   "devpost:32297": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "hack55"
   },
   "devpost:32308": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "FrostByte"
   },
   "devpost:32309": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Codeathon '27"
   },
   "devpost:32318": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Hack4Service: AcessHack"
   },
   "devpost:32319": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "ForgeHacks December 2026"
   },
   "devpost:32334": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "BioDiscovery: Exploring the Science of Life"
   },
   "devpost:32335": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "NeuroQuest - Exploring the Science of the Mind"
   },
   "devpost:32337": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "GenomeX: Decoding the Blueprint of Life"
   },
   "devpost:32339": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "Meltdown Hacks"
   },
   "devpost:32343": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "AI in Finance: Investing & Financial Decisions"
   },
   "devpost:32346": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": false,
    "title": "DeFy'27"
   },
   "devpost:32350": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "CSAI RESEARCH | WINTER 26"
+  },
+  "devpost:32357": {
+   "closing": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "opened": false,
+   "title": "Innovation AI"
   },
   "unstop:1652247": {
    "closing": true,
@@ -648,714 +669,721 @@
   "unstop:1730263": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "AETHOS - Day Zero"
   },
   "unstop:1730325": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Craft N Code (UP)"
   },
   "unstop:1735451": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Craft N Code (Chattisgarh)"
   },
   "unstop:1745935": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Craft N Code (West Bengal)"
   },
   "unstop:1746142": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Craft N Code (Haryana)"
   },
   "unstop:1746232": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Craft N Code (Telangana)"
   },
   "unstop:1746233": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Craft N Code (Delhi)"
   },
   "unstop:1746846": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Hacknexus"
   },
   "unstop:1759192": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "BeachHack Season 8"
   },
   "unstop:1759619": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "The Arcticathon"
   },
   "unstop:1761846": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Rabinjathon: Prime 1"
   },
   "unstop:1771992": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "INDIA GOT SPOT 1.0"
   },
   "unstop:1773120": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Hackday 2.0"
   },
   "unstop:1776729": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "HackZ'26"
   },
   "unstop:1777639": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Rack It Up 2026: 48-Hour Online Hackathon by Rack'Em"
   },
   "unstop:1782683": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "CTF - Capture The Flag"
   },
   "unstop:1782949": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Reverse Coding X"
   },
   "unstop:1782995": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "CPP - Competitive Programming Potpourri"
   },
   "unstop:1783515": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Code Conquest"
   },
   "unstop:1786652": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "VYTRON'26 Hackathon"
   },
   "unstop:1789849": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Goa Buildathon 27"
   },
   "unstop:1794479": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Inceptrix 3.0"
   },
   "unstop:1794889": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "The Code Vibes Hackathon 2.0"
   },
   "unstop:1795775": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Nexathon : Next Gen Hackathon"
   },
   "unstop:1799281": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Adaption Dataset Challenge"
   },
   "unstop:1799762": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Project Jupyter"
   },
   "unstop:1799765": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Crackhunt"
   },
   "unstop:1799800": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Solidworks"
   },
   "unstop:1800395": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Galuxium Nexus V3: The Global AI, Autonomous Systems & Venture SaaS Championship"
   },
   "unstop:1802090": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "CSS Battle"
   },
   "unstop:1803074": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "IDEATHON- FutureX: Innovating for Global Challenges"
   },
   "unstop:1805107": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Bad Ideas Only"
   },
   "unstop:1806122": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Defy'27"
   },
   "unstop:1811016": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Codathon | #1 Global Coding Contest"
   },
   "unstop:1811349": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "OpenCode 2026"
   },
   "unstop:1811493": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "ELU Build"
   },
   "unstop:1814002": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "CTF Cicada 2026"
   },
   "unstop:1814814": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "BUILDFEST 2026 \u2013 National Student Hackathon"
   },
   "unstop:1814983": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Protothon 2k26"
   },
   "unstop:1817737": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "CodeWarriors India 2026 - National Hackathon"
   },
   "unstop:1817749": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "CodeUnited India - National Hackathon"
   },
   "unstop:1817757": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Nurn 2026 \u2013 National Innovation & Technology Challenge"
   },
   "unstop:1817824": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "PromptWars x NEXORA"
   },
   "unstop:1820028": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Merry Shipmas Bengaluru: Christmas AI Hackathon"
   },
   "unstop:1820502": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "India AI Open 2026: Free AI Talent Contest for Students and Engineers"
   },
   "unstop:1820715": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Tauras by Revat: Crypto Trading Hackathon | Prove Your Edge, Then Trade It Live"
   },
   "unstop:1820854": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Apex CTF"
   },
   "unstop:1820868": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Hackathon"
   },
   "unstop:1820870": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "AWS Winter League 2026"
   },
   "unstop:1821473": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "OpenVerse '26"
   },
   "unstop:1821495": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Collzap College Fest'26 (Hackathon)"
   },
   "unstop:1821912": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Claude Build Challenge 2026"
   },
   "unstop:1823379": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Hack 2027"
   },
   "unstop:1823604": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Adaptics - Open Innovation Hackathon"
   },
   "unstop:1823779": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Unscripted '26"
   },
   "unstop:1824394": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Starlight Arena - AI Red Teaming Competition"
   },
   "unstop:1825938": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "CoMemor Contributor Challenge"
   },
   "unstop:1826401": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "AI CodeStorm 2026"
   },
   "unstop:1827472": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Finance Next Hackathon 2026"
   },
   "unstop:1827866": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "CodePulse 48 - National Hackathon"
   },
   "unstop:1828497": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Snow Code"
   },
   "unstop:1828645": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "InteractUp Nexus National Hackathon"
   },
   "unstop:1828678": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Hackday Dec"
   },
   "unstop:1828890": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Agentic AI Hackathon 2026"
   },
   "unstop:1829531": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Kalpa 2026: Deep Tech Hackathon"
   },
   "unstop:1829674": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "AI Agent Development & Enhancement Hackathon"
   },
   "unstop:1829921": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Dry Run: DSA Challenge"
   },
   "unstop:1830705": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "CodeAtScale - National Hackathon"
   },
   "unstop:1831381": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Craft N Code (Andhra Pradesh)"
   },
   "unstop:1831389": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Craft N Code (Madhya Pradesh)"
   },
   "unstop:1831390": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Craft N Code (Jharkhand)"
   },
   "unstop:1831393": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Craft N Code (Bihar)"
   },
   "unstop:1831394": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Craft N Code (Punjab)"
   },
   "unstop:1831784": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "DSA WAR"
   },
   "unstop:1832178": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "BuildWithBold India 2026 - National Hackathon"
   },
   "unstop:1832268": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "NullOrigin: 24 hour International CTF 2027"
   },
   "unstop:1836017": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Ghanex End-Of-Year Buildathon 2026"
   },
   "unstop:1836653": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "NOC Zero: Learn. Build. Fix."
   },
   "unstop:1836876": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "INR 10.5 Lakh Odisha Energy Innovation Hackathon 2027 | Govt of Odisha \u00d7 PanIIT"
   },
   "unstop:1836910": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Protocol-03 National Level Hackathon"
   },
   "unstop:1837310": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "The Finance X Game Theory Competition"
   },
   "unstop:1837448": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Build Setu 2026: National Prototype & AI Hackathon"
   },
   "unstop:1837449": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Zero-G Hacks \u2014 Free 72-Hour Online 3D CAD & Slicer Hackathon"
   },
   "unstop:1838869": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Clone Hackathon"
   },
   "unstop:1839499": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Winter Data Science Hackathon"
   },
   "unstop:1839918": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "HackTheFuture Hackathon"
   },
   "unstop:1839978": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "CODEX  Buildathon 2026"
   },
   "unstop:1840412": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation \u2013 Build and Measure AI Agents"
   },
   "unstop:1841253": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Winter of Code Social 2026"
   },
   "unstop:1841367": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Operation Blackout: Doomsday Protocol CTF"
   },
   "unstop:1842146": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "The Frontier"
   },
   "unstop:1842625": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "TechFiesta'27"
   },
   "unstop:1843777": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Cosmothon"
   },
   "unstop:1844080": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Beyond Limits 2027"
   },
   "unstop:1844651": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Build & Hired Sprint"
+  },
+  "unstop:1844747": {
+   "closing": true,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "opened": true,
+   "title": "Comminent presents Hacker Town"
   },
   "unstop:1845013": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "CodeOfDuty Hackathon"
   },
   "unstop:1845342": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "VERSEHACK 1.0 -Open Innovation Hackathon"
   },
   "unstop:1846518": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "PROJECT ZERO 2027 | International 36-Hour Online Hackathon \u2013 From Zero to Startup"
   },
   "unstop:1847086": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Gronex Engineering Cup #2: Production Incident Debugging Contest"
   },
   "unstop:1847820": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "MeetAndHack Hackathon"
   },
   "unstop:1847928": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Ingenium PRAGYAN'27 - Hardware Hackathon"
   },
   "unstop:1848111": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "CODEHIVE OPEN TOURNAMENT"
   },
@@ -1369,23 +1397,51 @@
   "unstop:1848639": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Promptwar hack2skill"
   },
   "unstop:1848744": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Code Kombat"
   },
   "unstop:1849209": {
    "closing": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "Skillinf App Design Challenge 2026 \u2013 Design the Future of Skillinf"
+  },
+  "unstop:1849795": {
+   "closing": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "opened": true,
+   "title": "Java training Re-Exam"
+  },
+  "unstop:1849847": {
+   "closing": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "opened": true,
+   "title": "ChaiAndCode Hackathon"
+  },
+  "unstop:1850229": {
+   "closing": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "opened": true,
+   "title": "BUG2GOLD"
+  },
+  "unstop:1850452": {
+   "closing": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "opened": true,
+   "title": "30-Day AI Agent Challenge \u2013 Build a Working AI Agent, Get It Verified | OfEd Professionals"
   }
  },
  "last_digest": "2026-12-08"

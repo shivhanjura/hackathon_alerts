@@ -1,0 +1,38 @@
+timezone: Asia/Kolkata
+digest_hour: 9          # daily "registration open now" digest is sent at/after this hour (IST)
+horizon_days: 45        # "opening soon" alerts only when registration opens within this many days
+fx_inr_per_usd: 85      # only used to compare Unstop prizes against the "major" prize threshold
+
+sources:
+  devfolio: {enabled: true}
+  unstop:   {enabled: true}
+  devpost:  {enabled: true}
+  mlh:      {enabled: false}   # selectors untested against the live page; enable and check logs
+
+location:
+  # online events always pass (India + global)
+  hybrid_counts_as_online: false   # hybrid = in-person component, so treated like offline
+  home_cities: [bengaluru, bangalore, chennai]   # offline/hybrid events here always pass
+
+major:                  # offline/hybrid events elsewhere pass only if they look "major"
+  prize_usd_min: 10000
+  keywords:
+    - smart india hackathon
+    - sih
+    - ethglobal
+    - ethindia
+    - hackmit
+    - mlh
+    - google
+    - microsoft
+    - amazon
+    - flipkart
+    - nvidia
+    - openai
+    - meta
+    - devfolio
+
+exclude:
+  women_only: true
+  invite_only: true
+  title_regex: ""       # e.g. "(?i)webinar|workshop"

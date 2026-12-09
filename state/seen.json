@@ -484,6 +484,13 @@
    "opened": true,
    "title": "PromptWarsXSyntaxSquad"
   },
+  "devpost:32228": {
+   "closing": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "opened": true,
+   "title": "ConstructEd 2026"
+  },
   "devpost:32230": {
    "closing": false,
    "first_seen": "2026-12-08",
@@ -1442,7 +1449,14 @@
    "last_seen": "2026-12-09",
    "opened": true,
    "title": "30-Day AI Agent Challenge \u2013 Build a Working AI Agent, Get It Verified | OfEd Professionals"
+  },
+  "unstop:1850693": {
+   "closing": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "opened": true,
+   "title": "Hackathon/Codechallenges"
   }
  },
- "last_digest": "2026-12-08"
+ "last_digest": "2026-12-09"
 }

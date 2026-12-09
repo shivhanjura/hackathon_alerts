@@ -32,7 +32,7 @@
   "devfolio:65d42f71b14f4e4b810d3eac1e14ac5a": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "opened": true,
    "title": "promptwaves"
   },
@@ -1388,7 +1388,7 @@
    "title": "Ingenium PRAGYAN'27 - Hardware Hackathon"
   },
   "unstop:1848111": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-09",
    "opened": true,
@@ -1414,6 +1414,13 @@
    "last_seen": "2026-12-09",
    "opened": true,
    "title": "Code Kombat"
+  },
+  "unstop:1849206": {
+   "closing": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "opened": true,
+   "title": "Road Safety Hackathon 2027"
   },
   "unstop:1849209": {
    "closing": false,
@@ -1456,6 +1463,27 @@
    "last_seen": "2026-12-09",
    "opened": true,
    "title": "Hackathon/Codechallenges"
+  },
+  "unstop:1850966": {
+   "closing": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "opened": true,
+   "title": "JustCodeIt Hackathon"
+  },
+  "unstop:1851398": {
+   "closing": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "opened": true,
+   "title": "Klymb AI Hackathon 2026: One Hackathon, Two Ways to Build"
+  },
+  "unstop:1852528": {
+   "closing": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "opened": true,
+   "title": "Digital Safety Hackathon 2026 (Sample Listing)"
   }
  },
  "last_digest": "2026-12-09"

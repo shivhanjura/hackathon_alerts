@@ -452,7 +452,7 @@
   "devpost:32134": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "opened": true,
    "title": "Dev Winter of Creativity"
   },
@@ -714,6 +714,20 @@
    "last_seen": "2026-12-11",
    "opened": true,
    "title": "Smart Infrastructure"
+  },
+  "devpost:32377": {
+   "closing": false,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "opened": false,
+   "title": "Moss Inference Hackathon (Bengaluru Edition)"
+  },
+  "devpost:32378": {
+   "closing": false,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "opened": false,
+   "title": "Global AI & Robotics Hackathon 2026"
   },
   "unstop:1652247": {
    "closing": true,
@@ -1101,7 +1115,7 @@
    "title": "Adaptics - Open Innovation Hackathon"
   },
   "unstop:1823779": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-11",
    "opened": true,
@@ -1185,7 +1199,7 @@
    "title": "AI Agent Development & Enhancement Hackathon"
   },
   "unstop:1829921": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-11",
    "opened": true,
@@ -1253,6 +1267,13 @@
    "last_seen": "2026-12-11",
    "opened": true,
    "title": "NullOrigin: 24 hour International CTF 2027"
+  },
+  "unstop:1833609": {
+   "closing": false,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "opened": true,
+   "title": "Genisys - World's Largest Agentic AI Hackathon"
   },
   "unstop:1836017": {
    "closing": false,
@@ -1381,7 +1402,7 @@
    "title": "Beyond Limits 2027"
   },
   "unstop:1844651": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-11",
    "opened": true,
@@ -1479,7 +1500,7 @@
    "title": "Skillinf App Design Challenge 2026 \u2013 Design the Future of Skillinf"
   },
   "unstop:1849795": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
    "opened": true,
@@ -1582,7 +1603,14 @@
    "last_seen": "2026-12-11",
    "opened": true,
    "title": "Build With Nova 2.0"
+  },
+  "unstop:1856112": {
+   "closing": false,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "opened": true,
+   "title": "EBHIGNA 2K27 Bug2Gold"
   }
  },
- "last_digest": "2026-12-10"
+ "last_digest": "2026-12-11"
 }

@@ -813,6 +813,13 @@
    "opened": true,
    "title": "AI-Agentathon"
   },
+  "devpost:32411": {
+   "closing": false,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "opened": false,
+   "title": "QTigerTraceX"
+  },
   "unstop:1652247": {
    "closing": true,
    "first_seen": "2026-12-08",
@@ -1488,7 +1495,7 @@
   "unstop:1842625": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "opened": true,
    "title": "TechFiesta'27"
   },
@@ -1722,6 +1729,13 @@
    "last_seen": "2026-12-17",
    "opened": true,
    "title": "AARAMBH -The HR Hackathon"
+  },
+  "unstop:1853486": {
+   "closing": false,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "opened": true,
+   "title": "Build Your Bharat Hackathon"
   },
   "unstop:1853976": {
    "closing": false,
@@ -2009,7 +2023,14 @@
    "last_seen": "2026-12-17",
    "opened": true,
    "title": "QuantFest"
+  },
+  "unstop:1869532": {
+   "closing": false,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "opened": true,
+   "title": "HACK DEVENGERS 3.0"
   }
  },
- "last_digest": "2026-12-16"
+ "last_digest": "2026-12-17"
 }

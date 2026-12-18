@@ -85,6 +85,13 @@
    "opened": true,
    "title": "HackNorth: Polar Edition"
   },
+  "devfolio:b922c3eda0ae46469f1d2ab7684b1810": {
+   "closing": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "opened": true,
+   "title": "Chain Forge"
+  },
   "devfolio:c84b90d65eff4ae083366fc1cc549e81": {
    "closing": true,
    "first_seen": "2026-12-08",
@@ -1121,6 +1128,13 @@
    "opened": true,
    "title": "Protothon 2k26"
   },
+  "unstop:1817499": {
+   "closing": false,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "opened": true,
+   "title": "Hack Uttar Pradesh 2026"
+  },
   "unstop:1817737": {
    "closing": true,
    "first_seen": "2026-12-08",
@@ -1220,7 +1234,7 @@
    "title": "Hack 2027"
   },
   "unstop:1823604": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-18",
    "opened": true,
@@ -2013,7 +2027,7 @@
   "unstop:1867890": {
    "closing": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "opened": true,
    "title": "SuperKreatives Buildathon"
   },
@@ -2093,6 +2107,20 @@
    "last_seen": "2026-12-18",
    "opened": true,
    "title": "Project Zero 2027 | International 36-Hour Online Hackathon"
+  },
+  "unstop:1872132": {
+   "closing": false,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "opened": true,
+   "title": "MCA - Coding Assessment"
+  },
+  "unstop:1872189": {
+   "closing": false,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "opened": true,
+   "title": "CodeDreamer Hackathon"
   }
  },
  "last_digest": "2026-12-18"

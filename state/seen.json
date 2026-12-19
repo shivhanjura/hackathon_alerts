@@ -302,6 +302,13 @@
    "opened": true,
    "title": "GenHacks"
   },
+  "devpost:31789": {
+   "closing": true,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "opened": true,
+   "title": "STEM2Connect AI Hackathon"
+  },
   "devpost:31795": {
    "closing": true,
    "first_seen": "2026-12-08",
@@ -777,6 +784,13 @@
    "last_seen": "2026-12-20",
    "opened": true,
    "title": "CSAI RESEARCH | WINTER 26"
+  },
+  "devpost:32355": {
+   "closing": false,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "opened": true,
+   "title": "Global Mathematical Modeling & Innovation Challenge"
   },
   "devpost:32357": {
    "closing": false,
@@ -1628,7 +1642,7 @@
   "unstop:1847407": {
    "closing": true,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "opened": true,
    "title": "Sherlock'D : A Detective-Themed CTF Challenge"
   },
@@ -2177,6 +2191,13 @@
    "last_seen": "2026-12-20",
    "opened": true,
    "title": "DSA CHALLENGE 2026"
+  },
+  "unstop:1874819": {
+   "closing": false,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "opened": true,
+   "title": "HackTheThrone Hackathon"
   },
   "unstop:1874821": {
    "closing": false,

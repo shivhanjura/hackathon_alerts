@@ -85,6 +85,13 @@
    "opened": true,
    "title": "Startup Sengal 2027"
   },
+  "devfolio:a95b624399c14eb8b4d51b2f5f716569": {
+   "closing": false,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "opened": true,
+   "title": "hack-mas"
+  },
   "devfolio:b6c18abf752947ea96e07c766da8b32e": {
    "closing": true,
    "first_seen": "2026-12-08",
@@ -947,7 +954,7 @@
    "title": "Craft N Code (Delhi)"
   },
   "unstop:1746234": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-20",
    "opened": true,
@@ -2186,7 +2193,7 @@
    "title": "Inner Circle Hack '26"
   },
   "unstop:1872132": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-20",
    "opened": true,
@@ -2212,6 +2219,13 @@
    "last_seen": "2026-12-20",
    "opened": true,
    "title": "DSA CHALLENGE 2026"
+  },
+  "unstop:1874736": {
+   "closing": false,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "opened": true,
+   "title": "HackWithUs India 2026 \u2013 National Hackathon"
   },
   "unstop:1874819": {
    "closing": false,

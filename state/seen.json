@@ -1549,7 +1549,7 @@
    "title": "Winter Data Science Hackathon"
   },
   "unstop:1839918": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-21",
    "opened": true,
@@ -2254,6 +2254,20 @@
    "last_seen": "2026-12-21",
    "opened": true,
    "title": "Coderrr Hackathon 001 \u2014 \u20b930,000 Cash Prize Pool"
+  },
+  "unstop:1877113": {
+   "closing": false,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "opened": true,
+   "title": "\u0906RAMBH"
+  },
+  "unstop:1878413": {
+   "closing": false,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "opened": true,
+   "title": "Data Analytics Hackathon"
   }
  },
  "last_digest": "2026-12-21"

@@ -904,6 +904,13 @@
    "opened": false,
    "title": "JerseyJam"
   },
+  "devpost:32435": {
+   "closing": false,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "opened": true,
+   "title": "CiV Advent Mini-CTF Week"
+  },
   "unstop:1652247": {
    "closing": true,
    "first_seen": "2026-12-08",
@@ -2249,5 +2256,5 @@
    "title": "Coderrr Hackathon 001 \u2014 \u20b930,000 Cash Prize Pool"
   }
  },
- "last_digest": "2026-12-20"
+ "last_digest": "2026-12-21"
 }

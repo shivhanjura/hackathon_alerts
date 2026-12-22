@@ -897,6 +897,13 @@
    "opened": true,
    "title": "AI-Agentathon"
   },
+  "devpost:32408": {
+   "closing": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "opened": true,
+   "title": "CodeStorm Karachi - Hack Day 2026"
+  },
   "devpost:32411": {
    "closing": false,
    "first_seen": "2026-12-17",
@@ -945,6 +952,13 @@
    "last_seen": "2026-12-22",
    "opened": true,
    "title": "National Research & Cloud Innovation Challenge Season 4 by 3SVK \u2014 Powered by Adaption Labs | 5K+ Registrations"
+  },
+  "unstop:1718550": {
+   "closing": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "opened": true,
+   "title": "Placement Readiness Challenge \u2013 Quantitative Aptitude & Logical Reasoning"
   },
   "unstop:1730263": {
    "closing": false,
@@ -2046,7 +2060,7 @@
    "title": "Data Blitz 2026"
   },
   "unstop:1865177": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-22",
    "opened": true,
@@ -2149,6 +2163,13 @@
    "last_seen": "2026-12-22",
    "opened": true,
    "title": "HackBeyondBorders Hackathon"
+  },
+  "unstop:1868404": {
+   "closing": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "opened": true,
+   "title": "NeuraMorphix HackForge 2.0"
   },
   "unstop:1868505": {
    "closing": false,
@@ -2338,6 +2359,41 @@
    "last_seen": "2026-12-22",
    "opened": true,
    "title": "kode kurio"
+  },
+  "unstop:1880853": {
+   "closing": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "opened": true,
+   "title": "DREAMSPARK 2026 \u2013  Open Innovation Hackathon"
+  },
+  "unstop:1881048": {
+   "closing": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "opened": true,
+   "title": "Winter Data analytics Hackathon"
+  },
+  "unstop:1881125": {
+   "closing": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "opened": true,
+   "title": "UI/UX Showdown"
+  },
+  "unstop:1881178": {
+   "closing": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "opened": true,
+   "title": "XYRON FLAGFALL 2027"
+  },
+  "unstop:1881636": {
+   "closing": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "opened": true,
+   "title": "BuildAndBreak India National Hackathon"
   }
  },
  "last_digest": "2026-12-22"

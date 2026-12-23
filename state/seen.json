@@ -1402,7 +1402,7 @@
    "title": "Finance Next Hackathon 2026"
   },
   "unstop:1827866": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-23",
    "opened": true,

@@ -2472,6 +2472,13 @@
    "opened": true,
    "title": "DV Python Debugging Test"
   },
+  "unstop:1883353": {
+   "closing": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "opened": true,
+   "title": "SOZO"
+  },
   "unstop:1883713": {
    "closing": false,
    "first_seen": "2026-12-23",
@@ -2485,6 +2492,20 @@
    "last_seen": "2026-12-24",
    "opened": true,
    "title": "LNMHacks 9.0: CTF 4.O"
+  },
+  "unstop:1885153": {
+   "closing": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "opened": true,
+   "title": "Ti Forge 2.0"
+  },
+  "unstop:1886554": {
+   "closing": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "opened": true,
+   "title": "Blinkpals AI Hackathon"
   },
   "unstop:1886805": {
    "closing": false,

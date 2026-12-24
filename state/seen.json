@@ -1689,7 +1689,7 @@
    "title": "Comminent presents Hacker Town"
   },
   "unstop:1845013": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-24",
    "opened": true,

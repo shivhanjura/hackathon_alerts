@@ -2563,12 +2563,26 @@
    "opened": true,
    "title": "CHEM-HACK \u201927"
   },
+  "unstop:1888781": {
+   "closing": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "opened": true,
+   "title": "BitHunt 5.0"
+  },
   "unstop:1888814": {
    "closing": false,
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
    "opened": true,
    "title": "CTF \u2013 Capture The Flag"
+  },
+  "unstop:1889873": {
+   "closing": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "opened": true,
+   "title": "SSOJet Hackathon India 2027: Build a B2B SaaS App"
   }
  },
  "last_digest": "2026-12-25"

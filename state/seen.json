@@ -1355,7 +1355,7 @@
   "unstop:1820870": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-25",
    "opened": true,
    "title": "AWS Winter League 2026"
   },
@@ -1493,7 +1493,7 @@
    "title": "Dry Run: DSA Challenge"
   },
   "unstop:1830705": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-25",
    "opened": true,
@@ -2151,7 +2151,7 @@
    "title": "Agentic AI Hackathon"
   },
   "unstop:1867352": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-25",
    "opened": true,
@@ -2410,7 +2410,7 @@
    "title": "ZECKATHON | Mega-Hackathon 2027 \u2013 Win to Get Hired | \u20b930 Lakhs Worth of Stipends"
   },
   "unstop:1878413": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
    "opened": true,
@@ -2445,7 +2445,7 @@
    "title": "DREAMSPARK 2026 \u2013  Open Innovation Hackathon"
   },
   "unstop:1881048": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-25",
    "opened": true,
@@ -2571,5 +2571,5 @@
    "title": "CTF \u2013 Capture The Flag"
   }
  },
- "last_digest": "2026-12-24"
+ "last_digest": "2026-12-25"
 }

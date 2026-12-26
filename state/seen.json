@@ -15,6 +15,13 @@
  },
  "initialized": true,
  "items": {
+  "devfolio:342ebbc273ba4402bc850ea0f66042f5": {
+   "closing": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "opened": true,
+   "title": "UEC BuildFest Hackathon 2027"
+  },
   "devfolio:4470b13a397a413ca598d4413820eee5": {
    "closing": true,
    "first_seen": "2026-12-08",
@@ -1549,7 +1556,7 @@
    "title": "DSA WAR"
   },
   "unstop:1832178": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-26",
    "opened": true,
@@ -1565,7 +1572,7 @@
   "unstop:1833609": {
    "closing": true,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-26",
    "opened": true,
    "title": "Genisys - World's Largest Agentic AI Hackathon"
   },
@@ -1740,7 +1747,7 @@
   "unstop:1845918": {
    "closing": true,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "opened": true,
    "title": "Game Jam"
   },
@@ -2249,7 +2256,7 @@
    "title": "BuildOff 2026: Autonomous Garbage-Collecting Robot Challenge"
   },
   "unstop:1870094": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-26",
    "opened": true,
@@ -2549,6 +2556,13 @@
    "opened": true,
    "title": "VibeX 2.0 \u2013 Vibe Coding Hackathon| Google Developers Group On Campus"
   },
+  "unstop:1887611": {
+   "closing": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "opened": true,
+   "title": "Hack The New Year 2027"
+  },
   "unstop:1888216": {
    "closing": false,
    "first_seen": "2026-12-25",
@@ -2611,6 +2625,27 @@
    "last_seen": "2026-12-26",
    "opened": true,
    "title": "Bengaluru Hacks 2027"
+  },
+  "unstop:1891302": {
+   "closing": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "opened": true,
+   "title": "Zenithon 2.0 \u2013 Zenith of Hacks Burst of Ideas"
+  },
+  "unstop:1892385": {
+   "closing": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "opened": true,
+   "title": "CodeQuest"
+  },
+  "unstop:1892667": {
+   "closing": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "opened": true,
+   "title": "My 2027: Make It Happen Night"
   }
  },
  "last_digest": "2026-12-26"

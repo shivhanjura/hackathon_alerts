@@ -16,7 +16,7 @@
  "initialized": true,
  "items": {
   "devfolio:4470b13a397a413ca598d4413820eee5": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-26",
    "opened": true,
@@ -487,7 +487,7 @@
   "devpost:32060": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-26",
    "opened": true,
    "title": "Silicon Valley Buildathon"
   },
@@ -914,7 +914,7 @@
   "devpost:32408": {
    "closing": true,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "opened": true,
    "title": "CodeStorm Karachi - Hack Day 2026"
   },
@@ -1145,7 +1145,7 @@
   "unstop:1786652": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "opened": true,
    "title": "VYTRON'26 Hackathon"
   },
@@ -1773,7 +1773,7 @@
    "title": "Sherlock'D : A Detective-Themed CTF Challenge"
   },
   "unstop:1847820": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-26",
    "opened": true,
@@ -2597,7 +2597,21 @@
    "last_seen": "2026-12-26",
    "opened": true,
    "title": "CodeStorm X \u2013 AI Cybersecurity Open Innovation Hackathon"
+  },
+  "unstop:1889920": {
+   "closing": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "opened": true,
+   "title": "Craft N Code Gujarat"
+  },
+  "unstop:1891199": {
+   "closing": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "opened": true,
+   "title": "Bengaluru Hacks 2027"
   }
  },
- "last_digest": "2026-12-25"
+ "last_digest": "2026-12-26"
 }

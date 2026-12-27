@@ -988,6 +988,13 @@
    "opened": true,
    "title": "VentureForge: Winter Break Startup Challenge"
   },
+  "devpost:32483": {
+   "closing": false,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "opened": true,
+   "title": "UEC BuildFest"
+  },
   "unstop:1652247": {
    "closing": true,
    "first_seen": "2026-12-08",
@@ -2646,7 +2653,14 @@
    "last_seen": "2026-12-27",
    "opened": true,
    "title": "My 2027: Make It Happen Night"
+  },
+  "unstop:1893905": {
+   "closing": false,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "opened": true,
+   "title": "DevSprint India Hackathon"
   }
  },
- "last_digest": "2026-12-26"
+ "last_digest": "2026-12-27"
 }

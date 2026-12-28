@@ -93,7 +93,7 @@
    "title": "Startup Sengal 2027"
   },
   "devfolio:a95b624399c14eb8b4d51b2f5f716569": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-28",
    "opened": true,
@@ -1008,6 +1008,13 @@
    "last_seen": "2026-12-28",
    "opened": true,
    "title": "UEC BuildFest"
+  },
+  "devpost:32486": {
+   "closing": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "opened": false,
+   "title": "Devsprint"
   },
   "unstop:1652247": {
    "closing": true,
@@ -2662,7 +2669,7 @@
    "title": "Zenithon 2.0 \u2013 Zenith of Hacks Burst of Ideas"
   },
   "unstop:1892385": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28",
    "opened": true,
@@ -2688,7 +2695,35 @@
    "last_seen": "2026-12-28",
    "opened": true,
    "title": "MechNova: New Year Edition"
+  },
+  "unstop:1896967": {
+   "closing": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "opened": true,
+   "title": "Invest-Thon 2027 | Hackathon by Zetheta | \u20b95,00,000 Worth of Internship Stipends"
+  },
+  "unstop:1897001": {
+   "closing": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "opened": true,
+   "title": "Bank-a-Thon 2027 | Hackathon by Zetheta | \u20b95 Lakhs Worth of Internship Stipends"
+  },
+  "unstop:1897019": {
+   "closing": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "opened": true,
+   "title": "HealthTech 2027 | Hackathon by Zetheta | \u20b95 Lakhs Worth of Internship Stipends"
+  },
+  "unstop:1897033": {
+   "closing": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "opened": true,
+   "title": "Fin-IdeaThon 2027 | Hackathon by Zetheta | \u20b95 Lakhs Worth of Internship Stipends"
   }
  },
- "last_digest": "2026-12-27"
+ "last_digest": "2026-12-28"
 }

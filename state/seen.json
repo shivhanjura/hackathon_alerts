@@ -1016,6 +1016,13 @@
    "opened": false,
    "title": "Devsprint"
   },
+  "devpost:32495": {
+   "closing": false,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "opened": true,
+   "title": "BeyondTomorrow Summit"
+  },
   "unstop:1652247": {
    "closing": true,
    "first_seen": "2026-12-08",
@@ -1404,7 +1411,7 @@
   "unstop:1820870": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "opened": true,
    "title": "AWS Winter League 2026"
   },
@@ -1425,7 +1432,7 @@
   "unstop:1821912": {
    "closing": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "opened": true,
    "title": "Claude Build Challenge 2026"
   },
@@ -2480,7 +2487,7 @@
    "title": "Data Analytics Hackathon"
   },
   "unstop:1878816": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-29",
    "opened": true,
@@ -2800,6 +2807,41 @@
    "last_seen": "2026-12-29",
    "opened": true,
    "title": "Sudo Code"
+  },
+  "unstop:1901496": {
+   "closing": false,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "opened": true,
+   "title": "CyberSecurity Innovation Challenge 2.0"
+  },
+  "unstop:1901533": {
+   "closing": false,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "opened": true,
+   "title": "Build with AI Hackahton"
+  },
+  "unstop:1901536": {
+   "closing": true,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "opened": true,
+   "title": "Code Club Online Assessment (SY and TY)"
+  },
+  "unstop:1901539": {
+   "closing": false,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "opened": true,
+   "title": "Prompt to Prototype Hackathon"
+  },
+  "unstop:1902420": {
+   "closing": false,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "opened": true,
+   "title": "Skillinf Open Challenge 2027"
   }
  },
  "last_digest": "2026-12-29"

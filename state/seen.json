@@ -1185,7 +1185,7 @@
    "title": "VYTRON'26 Hackathon"
   },
   "unstop:1789849": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-29",
    "opened": true,
@@ -1751,6 +1751,13 @@
    "opened": true,
    "title": "Build & Hired Sprint"
   },
+  "unstop:1844684": {
+   "closing": false,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "opened": true,
+   "title": "CodeStorm"
+  },
   "unstop:1844747": {
    "closing": true,
    "first_seen": "2026-12-09",
@@ -1796,7 +1803,7 @@
   "unstop:1845929": {
    "closing": true,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "opened": true,
    "title": "Pulse Quest"
   },
@@ -2006,7 +2013,7 @@
   "unstop:1856112": {
    "closing": true,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-29",
    "opened": true,
    "title": "EBHIGNA 2K27 Bug2Gold"
   },
@@ -2111,7 +2118,7 @@
   "unstop:1863062": {
    "closing": true,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "opened": true,
    "title": "Hacknova - National Level Innovation and Technology Hackathon"
   },
@@ -2766,13 +2773,34 @@
    "opened": true,
    "title": "HACKAXIOS 2K27"
   },
+  "unstop:1899284": {
+   "closing": false,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "opened": true,
+   "title": "DEVWARS"
+  },
+  "unstop:1899725": {
+   "closing": true,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "opened": true,
+   "title": "Code Club Online Assessment (FY)"
+  },
   "unstop:1899726": {
    "closing": false,
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29",
    "opened": true,
    "title": "Ignition: online project competition, January 2027"
+  },
+  "unstop:1901019": {
+   "closing": false,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "opened": true,
+   "title": "Sudo Code"
   }
  },
- "last_digest": "2026-12-28"
+ "last_digest": "2026-12-29"
 }

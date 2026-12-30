@@ -1339,7 +1339,7 @@
    "title": "BUILDFEST 2026 \u2013 National Student Hackathon"
   },
   "unstop:1814983": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-30",
    "opened": true,
@@ -2641,7 +2641,7 @@
    "title": "0xTi 2.0"
   },
   "unstop:1888478": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-30",
    "opened": true,

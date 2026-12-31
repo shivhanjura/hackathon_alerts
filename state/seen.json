@@ -2599,7 +2599,7 @@
    "title": "SOZO"
   },
   "unstop:1883713": {
-   "closing": false,
+   "closing": true,
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-31",
    "opened": true,
@@ -2891,6 +2891,13 @@
    "last_seen": "2026-12-31",
    "opened": true,
    "title": "Bharat Edge Builders 2027"
+  },
+  "unstop:1907549": {
+   "closing": false,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "opened": true,
+   "title": "Vibe Coding Hackathon 2027"
   }
  },
  "last_digest": "2026-12-31"

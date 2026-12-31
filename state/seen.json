@@ -659,6 +659,13 @@
    "opened": true,
    "title": "Zyrelyx Global AI Hackathon"
   },
+  "devpost:32237": {
+   "closing": false,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "opened": false,
+   "title": "New years goal hackothon"
+  },
   "devpost:32248": {
    "closing": true,
    "first_seen": "2026-12-08",
@@ -1831,7 +1838,7 @@
   "unstop:1845929": {
    "closing": true,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "opened": true,
    "title": "Pulse Quest"
   },
@@ -2877,7 +2884,14 @@
    "last_seen": "2026-12-31",
    "opened": true,
    "title": "Grand Hackathon \u2013 Technovation 2027"
+  },
+  "unstop:1903973": {
+   "closing": false,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "opened": true,
+   "title": "Bharat Edge Builders 2027"
   }
  },
- "last_digest": "2026-12-30"
+ "last_digest": "2026-12-31"
 }

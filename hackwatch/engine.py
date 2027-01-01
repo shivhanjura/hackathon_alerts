@@ -83,64 +83,48 @@ def _chunk(blocks: list[str], limit: int = 3800) -> list[str]:
     return out
 
 
-def digest(wanted_items: list[Hackathon], now: datetime, tz: ZoneInfo) -> list[str]:
+def digest(wanted_items: list[Hackathon], now: datetime, tz: ZoneInfo,
+           notes: list[str] | None = None) -> list[str]:
     far = datetime.max.replace(tzinfo=now.tzinfo)
     open_ = sorted((h for h in wanted_items if reg_state(h, now) == "open"),
                    key=lambda h: h.reg_end or far)
-    soon = sorted((h for h in wanted_items if reg_state(h, now) == "upcoming"),
-                  key=lambda h: h.reg_start or far)
-    blocks: list[str] = []
+    blocks: list[str] = list(notes or [])
     if open_:
         blocks.append(f"📋 <b>Registration open now ({len(open_)})</b>")
         for h in open_:
             urgent = h.reg_end and h.reg_end - now <= timedelta(hours=CLOSING_HOURS)
             blocks.append(card(h, now, tz, "⏰" if urgent else "•"))
-    if soon:
-        blocks.append(f"🔜 <b>Opening soon ({len(soon)})</b>")
-        for h in soon:
-            blocks.append(card(h, now, tz, "•"))
-    if not blocks:
-        blocks.append("📋 No matching hackathons right now.")
+    else:
+        blocks.append("📋 No matching hackathons with open registration today.")
     return _chunk(blocks)
 
 
 # ---------- diffing ----------
 def process(items: list[Hackathon], state: dict, cfg: dict, now: datetime,
             force_digest: bool = False) -> tuple[list[str], dict]:
+    """Only two kinds of messages: the daily digest (registration-open hackathons only,
+    plus any pending source-health notes) and a one-off 'closes within 48h' alert."""
     tz = ZoneInfo(cfg.get("timezone", "Asia/Kolkata"))
     st = copy.deepcopy(state)
     st.setdefault("items", {})
-    first_run = not st.get("initialized")
     today = now.astimezone(tz).date().isoformat()
 
     unique = {h.key: h for h in items}
-    good = [h for h in unique.values() if wanted(h, cfg, now)]
+    good = [h for h in unique.values() if wanted(h, cfg, now) and reg_state(h, now) == "open"]
     msgs: list[str] = []
 
     for h in good:
-        rs = reg_state(h, now)
-        rec = st["items"].get(h.key)
+        rec = st["items"].setdefault(h.key, {"title": h.title, "first_seen": today, "closing": False})
         closing = bool(h.reg_end and timedelta(0) < h.reg_end - now <= timedelta(hours=CLOSING_HOURS))
-        if rec is None:
-            rec = st["items"][h.key] = {
-                "title": h.title, "first_seen": today,
-                "opened": rs == "open", "closing": first_run and closing,
-            }
-            if not first_run:
-                msgs.append(card(h, now, tz, "🆕" if rs == "open" else "🔜"))
-        else:
-            if rs == "open" and not rec.get("opened"):
-                rec["opened"] = True
-                msgs.append(card(h, now, tz, "🟢 Registration just opened:"))
-        if rs == "open" and closing and not rec.get("closing"):
+        if closing and not rec.get("closing"):
             rec["closing"] = True
-            msgs.append(card(h, now, tz, "⏰ Closing soon:"))
+            msgs.append(card(h, now, tz, "⏰ Registration closes soon:"))
         rec["last_seen"] = today
 
-    if first_run or force_digest or (
-            now.astimezone(tz).hour >= cfg.get("digest_hour", 9)
-            and st.get("last_digest") != today):
-        msgs += digest(good, now, tz)
+    due = now.astimezone(tz).hour >= cfg.get("digest_hour", 9) and st.get("last_digest") != today
+    if force_digest or due:
+        notes = st.pop("pending_notes", [])
+        msgs += digest(good, now, tz, notes)
         st["last_digest"] = today
 
     cutoff = (now - timedelta(days=PRUNE_DAYS)).astimezone(tz).date().isoformat()

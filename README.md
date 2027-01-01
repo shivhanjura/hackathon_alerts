@@ -2,11 +2,10 @@
 
 Polls Devfolio, Unstop and Devpost (MLH optional) every 30 min via GitHub Actions and pings you on Telegram.
 
-**What you get**
-- 🆕 a new hackathon appears · 🟢 registration just opened · ⏰ closes within 48h
-- A daily 9am IST digest of everything whose registration is open right now (and what opens soon). It doubles as a heartbeat: no digest = check the Actions tab.
-- ⚠️ an alert if a source fails 3 runs in a row (API change, or the site blocking GitHub's IPs).
-- The first run sends only the digest, not one alert per existing hackathon.
+**What you get** (only two kinds of message)
+- A daily digest at ~9am IST listing hackathons whose registration is **open right now**. A hackathon never appears before its registration opens.
+- ⏰ one alert per hackathon when its registration closes within 48h.
+- If a source breaks (3 failed runs in a row), a warning line is added to the next digest. No digest at all = the workflow stopped; check the Actions tab.
 
 **Rules** (`config.yaml`): online always passes (India + global). In-person/hybrid passes only in Bengaluru/Bangalore/Chennai, or if it looks major (platform-featured, keyword match like Smart India Hackathon/ETHGlobal/big-tech, or prize ≥ $10k).
 

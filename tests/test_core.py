@@ -70,53 +70,61 @@ def test_status_and_exclusions():
     assert not wanted(H(invite_only=True), CFG, NOW)
 
 
-def test_first_run_digest_then_only_new_alerts():
+def test_only_daily_digest_no_per_item_alerts():
     a, b = H(id="a", title="Alpha"), H(id="b", title="Beta")
     msgs, st = engine.process([a, b], {}, CFG, NOW)
-    assert len(msgs) == 1 and "Alpha" in msgs[0] and "Beta" in msgs[0]  # digest only, no per-item flood
-    # same data, later same day: nothing
+    assert len(msgs) == 1 and "Alpha" in msgs[0] and "Beta" in msgs[0]
     msgs, st = engine.process([a, b], st, CFG, NOW + timedelta(minutes=30))
     assert msgs == []
-    # new hackathon appears -> one alert
-    c = H(id="c", title="Gamma")
+    c = H(id="c", title="Gamma")  # new hackathon mid-day: no instant alert
     msgs, st = engine.process([a, b, c], st, CFG, NOW + timedelta(hours=1))
-    assert len(msgs) == 1 and "🆕" in msgs[0] and "Gamma" in msgs[0]
-    msgs, st = engine.process([a, b, c], st, CFG, NOW + timedelta(hours=2))
     assert msgs == []
+    next_day = datetime(2026, 12, 8, 4, 0, tzinfo=timezone.utc)  # 09:30 IST
+    msgs, st = engine.process([a, b, c], st, CFG, next_day)
+    assert len(msgs) == 1 and "Gamma" in msgs[0] and "(3)" in msgs[0]
 
 
-def _alerts(msgs):
-    return [m for m in msgs if "open now (" not in m and "Opening soon (" not in m]
-
-
-def test_registration_opens_later_and_closing_soon():
+def test_hackathon_hidden_until_registration_opens():
     up = H(id="u", title="Later", reg_start=NOW + timedelta(days=3), reg_end=NOW + timedelta(days=20))
-    _, st = engine.process([], {}, CFG, NOW)  # initialise
-    msgs, st = engine.process([up], st, CFG, NOW)
-    assert len(msgs) == 1 and "🔜" in msgs[0]
-    later = NOW + timedelta(days=3, hours=1)
-    msgs, st = engine.process([up], st, CFG, later)
-    msgs = _alerts(msgs)
-    assert len(msgs) == 1 and "just opened" in msgs[0]
-    near_end = up.reg_end - timedelta(hours=10)
-    msgs, st = engine.process([up], st, CFG, near_end)
-    msgs = _alerts(msgs)
-    assert len(msgs) == 1 and "Closing soon" in msgs[0]
-    msgs, st = engine.process([up], st, CFG, near_end + timedelta(minutes=30))
-    assert _alerts(msgs) == []
+    msgs, st = engine.process([up], {}, CFG, NOW)
+    assert len(msgs) == 1 and "Later" not in msgs[0] and "No matching" in msgs[0]
+    assert "devfolio:u" not in st["items"]
+    day = datetime(2026, 12, 11, 5, 0, tzinfo=timezone.utc)  # after it opened, 10:30 IST
+    msgs, st = engine.process([up], st, CFG, day)
+    assert len(msgs) == 1 and "Later" in msgs[0] and "open now (1)" in msgs[0]
+
+
+def test_closing_soon_alert_once():
+    h = H(id="c", title="Closer", reg_end=NOW + timedelta(hours=50))
+    msgs, st = engine.process([h], {}, CFG, NOW)
+    assert len(msgs) == 1 and "closes soon" not in msgs[0]  # just the digest
+    msgs, st = engine.process([h], st, CFG, NOW + timedelta(hours=4))  # now 46h left, same IST day
+    assert len(msgs) == 1 and "closes soon" in msgs[0] and "Closer" in msgs[0]
+    msgs, st = engine.process([h], st, CFG, NOW + timedelta(hours=5))
+    assert msgs == []
+    far = H(id="f", title="Far", reg_end=NOW + timedelta(days=9))
+    msgs, st = engine.process([far], st, CFG, NOW + timedelta(hours=6))
+    assert msgs == []
 
 
 def test_daily_digest_once_per_day_after_9_ist():
     a = H(id="a")
     _, st = engine.process([a], {}, CFG, NOW)
-    next_day_early = datetime(2026, 12, 8, 2, 0, tzinfo=timezone.utc)  # 07:30 IST
-    msgs, st = engine.process([a], st, CFG, next_day_early)
+    msgs, st = engine.process([a], st, CFG, datetime(2026, 12, 8, 2, 0, tzinfo=timezone.utc))  # 07:30 IST
     assert msgs == []
     next_day = datetime(2026, 12, 8, 4, 0, tzinfo=timezone.utc)  # 09:30 IST
     msgs, st = engine.process([a], st, CFG, next_day)
     assert len(msgs) == 1
     msgs, st = engine.process([a], st, CFG, next_day + timedelta(hours=1))
     assert msgs == []
+
+
+def test_health_notes_ride_in_next_digest():
+    st = {"pending_notes": ["⚠️ <b>Unstop</b> has failed 3 runs in a row: 403"], "last_digest": "2026-12-07"}
+    msgs, st = engine.process([H()], st, CFG, NOW)  # digest already sent today -> held
+    assert msgs == [] and st["pending_notes"]
+    msgs, st = engine.process([H()], st, CFG, datetime(2026, 12, 8, 4, 0, tzinfo=timezone.utc))
+    assert "Unstop" in msgs[0] and "pending_notes" not in st
 
 
 def test_source_failure_alert_and_recovery():
@@ -137,9 +145,9 @@ def test_source_failure_alert_and_recovery():
     assert state["health"]["unstop"]["fails"] == 1
 
 
-def test_failed_source_does_not_trigger_false_new_alerts():
+def test_failed_source_does_not_cause_closing_or_digest_noise():
     a = H(id="a")
     _, st = engine.process([a], {}, CFG, NOW)
-    msgs, st = engine.process([], st, CFG, NOW + timedelta(minutes=30))  # source down -> no items
-    msgs, st = engine.process([a], st, CFG, NOW + timedelta(hours=1))   # back -> not "new"
+    msgs, st = engine.process([], st, CFG, NOW + timedelta(minutes=30))
+    msgs, st = engine.process([a], st, CFG, NOW + timedelta(hours=1))
     assert msgs == []

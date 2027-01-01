@@ -38,8 +38,10 @@ def main(argv=None) -> int:
 
     fetchers = {n: f for n, f in SOURCES.items() if cfg.get("sources", {}).get(n, {}).get("enabled")}
     items, health_alerts = engine.collect(cfg, state, fetchers)
+    # source-health warnings ride along in the next daily digest instead of pinging separately
+    if health_alerts:
+        state.setdefault("pending_notes", []).extend(health_alerts)
     msgs, new_state = engine.process(items, state, cfg, now, force_digest=args.digest)
-    msgs = health_alerts + msgs
     logging.info("fetched %d items, %d messages to send", len(items), len(msgs))
 
     if args.dry_run:

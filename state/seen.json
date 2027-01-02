@@ -1058,6 +1058,12 @@
    "opened": true,
    "title": "Marina Winter STEM Challenge 2027"
   },
+  "devpost:32517": {
+   "closing": false,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "title": "CSC Kickstartathon"
+  },
   "unstop:1652247": {
    "closing": true,
    "first_seen": "2026-12-08",
@@ -2969,5 +2975,5 @@
    "title": "DAWN 2027"
   }
  },
- "last_digest": "2027-01-01"
+ "last_digest": "2027-01-02"
 }

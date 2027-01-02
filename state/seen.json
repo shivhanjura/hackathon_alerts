@@ -561,6 +561,12 @@
    "opened": true,
    "title": "Syntax Hacks 2026"
   },
+  "devpost:32118": {
+   "closing": false,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "title": "Kestra Flow State"
+  },
   "devpost:32132": {
    "closing": true,
    "first_seen": "2026-12-08",
@@ -2973,6 +2979,24 @@
    "last_seen": "2027-01-02",
    "opened": true,
    "title": "DAWN 2027"
+  },
+  "unstop:1909602": {
+   "closing": false,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "title": "AgentSprint India 2027: AI Agent Hackathon"
+  },
+  "unstop:1910706": {
+   "closing": false,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "title": "PROMPT TO PRODUCT 2K27 \u2013 AI-Assisted Software Development Challenge"
+  },
+  "unstop:1911304": {
+   "closing": false,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "title": "BIRTS INNOVATE 2027"
   }
  },
  "last_digest": "2027-01-02"
